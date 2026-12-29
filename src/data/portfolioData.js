@@ -1,0 +1,202 @@
+export const portfolioData = {
+  personal: {
+    logoText: 'NITHYASRI',
+    name: 'Nithyasri Ramesh',
+    title: 'Frontend Developer',
+    subtitle: 'MCA Graduate | React.js Developer',
+    graduationYear: '2026',
+    college: 'A.V.C. College of Engineering',
+    cgpa: '8.4',
+    profileImage: '/images/nithyasri-profile.jpg',
+    heroBio:
+      'I am a passionate Frontend Developer specializing in React.js, JavaScript, HTML5, and CSS3. I enjoy building responsive, user-friendly web applications with clean UI designs and seamless API integration.',
+    summary:
+      'Motivated Frontend Developer with hands-on experience in developing responsive and user-friendly web applications using React.js, JavaScript, HTML5, and CSS3. Skilled in building reusable UI components, integrating RESTful APIs, and creating responsive web interfaces. Familiar with Python, MySQL, Git, GitHub, and Postman, with foundational knowledge of AWS and Machine Learning. Experienced in contributing to real-world web projects and developing clean, maintainable, and scalable frontend solutions.',
+    email: 'rnithyasrivaishu1305@gmail.com',
+    phone: '9003727408',
+    phoneDisplay: '+91 90037 27408',
+    location: 'Mayiladuthurai, Tamil Nadu',
+    linkedin: 'https://www.linkedin.com/in/nithyasri1316/',
+    github: 'https://github.com/rnithyasrivaishu',
+  },
+
+  experience: {
+    role: 'Junior Software Developer — Intern',
+    company: 'Thiran360AI',
+    location: 'Gobichettipalayam, India',
+    duration: '6 Months Internship',
+    period: '2026',
+    techStack: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'RESTful APIs'],
+    responsibilities: [
+      'Developed and maintained responsive web applications using React.js, JavaScript (ES6+), HTML5, and CSS3 based on project requirements.',
+      'Created reusable React components and structured UI layouts to improve code quality and maintainability.',
+      'Integrated RESTful APIs to fetch dynamic data and support smooth communication between frontend and backend.',
+      'Implemented responsive designs and cross-browser compatibility for consistent user experiences across different devices.',
+      'Collaborated with team members to develop features, integrate APIs, test functionality, and resolve UI issues.',
+      'Optimized UI components and application performance to improve usability and provide a smooth browsing experience.',
+    ],
+  },
+
+  skills: [
+    {
+      id: 'react',
+      name: 'React.js',
+      group: 'Frontend',
+      category: 'Frontend Library',
+      level: 90,
+      detail: 'Building reusable UI components, hooks, state management, and responsive SPAs.',
+    },
+    {
+      id: 'javascript',
+      name: 'JavaScript',
+      group: 'Languages',
+      category: 'ES6+ Language',
+      level: 86,
+      detail: 'Modern ES6+ syntax, async REST API handling, DOM logic, and interactive flows.',
+    },
+    {
+      id: 'html5',
+      name: 'HTML5',
+      group: 'Frontend',
+      category: 'Semantic Markup',
+      level: 92,
+      detail: 'Clean semantic structure, accessibility best practices, and SEO-friendly markup.',
+    },
+    {
+      id: 'css3',
+      name: 'CSS3',
+      group: 'Frontend',
+      category: 'Responsive Styling',
+      level: 88,
+      detail: 'Flexbox, CSS Grid, fluid mobile-first layouts, and smooth UI micro-interactions.',
+    },
+    {
+      id: 'python',
+      name: 'Python',
+      group: 'Languages',
+      category: 'Programming',
+      level: 75,
+      detail: 'General-purpose programming, problem solving, and foundational Machine Learning.',
+    },
+    {
+      id: 'mysql',
+      name: 'MySQL',
+      group: 'Database & Tools',
+      category: 'Relational Database',
+      level: 76,
+      detail: 'Relational schema literacy, structured SQL queries, and backend data workflows.',
+    },
+    {
+      id: 'git',
+      name: 'Git and GitHub',
+      group: 'Database & Tools',
+      category: 'Version Control',
+      level: 84,
+      detail: 'Branching workflows, pull requests, code reviews, and collaborative version control.',
+    },
+    {
+      id: 'aws',
+      name: 'AWS',
+      group: 'Cloud',
+      category: 'Cloud Foundations',
+      level: 78,
+      detail: 'AWS Certified Cloud Practitioner with core cloud services and security foundations.',
+    },
+  ],
+
+  projects: [
+    {
+      id: 'gobi360',
+      name: 'Gobi360',
+      subtitle: 'service-web',
+      image: '/images/gobi360-logo.png',
+      isLogo: true,
+      shortDesc:
+        'A multi-service local e-commerce platform connecting Gobi customers with nearby shops, food, retail products, and service providers in one place.',
+      fullDesc:
+        'Built responsive React.js interfaces with REST API integration for shop discovery, product browsing, online ordering, purchase-based reward points, and service enquiry quotations.',
+      techStack: ['React.js', 'JavaScript', 'REST APIs'],
+      githubUrl: 'https://github.com/rnithyasrivaishu',
+      liveUrl: 'https://gobi360.in/',
+      liveLabel: 'Live Demo',
+      status: 'Live',
+    },
+    {
+      id: 'stgesports',
+      name: 'STG Esports',
+      subtitle: 'Tournament Platform',
+      image: '/images/stgesports-logo.jpg',
+      isLogo: true,
+      isDarkLogo: true,
+      shortDesc:
+        'A responsive BGMI/PUBG esports tournament platform displaying live tournament details, match schedules, rankings, results, and prize pools.',
+      fullDesc:
+        'Built the frontend using React.js with dynamic REST API integration so players and fans can seamlessly browse ongoing tournaments, leaderboards, and match outcomes.',
+      techStack: ['React.js', 'JavaScript', 'REST APIs'],
+      githubUrl: 'https://github.com/rnithyasrivaishu',
+      liveUrl: 'https://stgesports.in/',
+      liveLabel: 'Live Demo',
+      status: 'Live',
+    },
+    {
+      id: 'sbn',
+      name: 'Social Business Network',
+      subtitle: 'Business Networking',
+      image: '/images/sbn-logo.jpg',
+      isLogo: true,
+      shortDesc:
+        'A professional social business networking platform connecting users by project requirements, domains, and collaboration opportunities.',
+      fullDesc:
+        'Developed responsive React.js interfaces for user profiles, project discovery, networking connections, and interactive workflows backed by live REST APIs.',
+      techStack: ['React.js', 'JavaScript', 'REST APIs'],
+      githubUrl: 'https://github.com/rnithyasrivaishu',
+      liveUrl: 'https://socialbusinessnetwork.in/',
+      liveLabel: 'Live Demo',
+      status: 'Live',
+    },
+  ],
+
+  education: [
+    {
+      degree: 'Master of Computer Applications (MCA)',
+      institution: 'A.V.C. College of Engineering, Mannampandal, Mayiladuthurai',
+      university: 'Anna University',
+      period: '2024 – 2026',
+      cgpa: '8.4',
+    },
+    {
+      degree: 'Bachelor of Computer Applications (BCA)',
+      institution: 'A.V.C. College (Autonomous), Mannampandal, Mayiladuthurai',
+      university: 'Annamalai University',
+      period: '2021 – 2024',
+      cgpa: '7.4',
+    },
+  ],
+
+  certifications: [
+    {
+      title: 'AWS Certified Cloud Practitioner',
+      issuer: 'Amazon Web Services (AWS)',
+      category: 'Cloud Computing',
+      image: '/images/cert-aws.png',
+      pdfUrl: '/certificates/aws-cloud-practitioner.pdf',
+      issued: 'April 29, 2026 – April 29, 2029',
+      credentialId: 'dbfdd43157b7404a83b5963e1079cea3',
+      description:
+        'Validated foundational understanding of AWS Cloud concepts, core services, security, architecture, and cloud economics.',
+      verifyUrl: 'https://aws.amazon.com/verification',
+    },
+    {
+      title: 'Introduction to Machine Learning',
+      issuer: 'NPTEL • IIT Madras (Elite — 71%)',
+      category: 'Machine Learning',
+      image: '/images/cert-nptel.png',
+      pdfUrl: '/certificates/nptel-machine-learning.pdf',
+      issued: 'Jul–Oct 2025 (12 Week Course)',
+      credentialId: 'NPTEL25CS91S463300144',
+      description:
+        'Earned NPTEL Elite certification from IIT Madras with a 71% consolidated score (25/25 in online assignments, 45.75/75 in proctored exam).',
+      verifyUrl: 'https://nptel.ac.in/noc',
+    },
+  ],
+}
