@@ -1,4 +1,4 @@
-import { AwardIcon, ExternalLinkIcon } from './Icons'
+import { AwardIcon } from './Icons'
 import { Reveal } from './Reveal'
 
 export function Certifications({ certifications }) {
@@ -42,16 +42,6 @@ export function Certifications({ certifications }) {
                     <span className="cert-id-label">Credential ID:</span>
                     <code className="cert-id-code">{cert.credentialId}</code>
                   </div>
-
-                  <a
-                    href={cert.verifyUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="cert-verify-link"
-                  >
-                    <span>Verify Credential</span>
-                    <ExternalLinkIcon size={15} />
-                  </a>
                 </div>
               </article>
             </Reveal>

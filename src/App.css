@@ -1281,7 +1281,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin-bottom: 16px;
+  margin-bottom: 0;
   padding: 8px 12px;
   background-color: var(--bg-cream);
   border: 1px solid var(--border-subtle);
@@ -1753,7 +1753,7 @@ a.contact-value:hover {
     align-items: flex-start;
     gap: 3px;
     padding: 8px 10px;
-    margin-bottom: 14px;
+    margin-bottom: 0;
   }
 
   .cert-id-code {
